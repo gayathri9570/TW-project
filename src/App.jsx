@@ -1,8 +1,8 @@
-import Recipes from './Feactures/Recipes'
+import Counter from "./Feactures/CounterReducer";
 function App() {
   return(
-    <div>
-      <Recipes/>
+    <div className="myclass">
+      <Counter/>
     </div>
   )
 }
